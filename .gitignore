@@ -1,0 +1,5 @@
+node_modules
+.next
+components/heavy
+AGENTS.md
+CLAUDE.md
